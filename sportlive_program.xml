@@ -1952,7 +1952,20 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>07:20</StartTime>
+    <StartTime>07:00</StartTime>
+    <PrimaryGenre>Gokart</PrimaryGenre>
+    <Title>Dansk Gokart Cup</Title>
+    <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13219-de558a6a-db83-4f9c-a02e-45e787163556.jpg?temp_url_sig=3625a05ef8ce6ae5741a5964f22fe825e2bc19bd&amp;temp_url_expires=4930637961</StillSceneUrl>
+    <ShortDescription>Reportage fra 2. afdeling af Dansk Gokart Cup i Aarhus.</ShortDescription>
+    <LongDescription>Reportage fra 2. afdeling af Dansk Gokart Cup, som blev afviklet søndag d. 12. april i Racehall Aarhus med nogle af Danmarks bedste indendørs gokartkørere. Reporter: Jørn Husum.</LongDescription>
+  </Event>
+  <Event>
+    <Date>10/12/2026</Date>
+    <StartTime>07:35</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -1965,7 +1978,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>08:25</StartTime>
+    <StartTime>08:35</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Pokalfinale for herrer</Title>
     <EpisodeTitle>Randers Cimbria-Team FOG Næstved</EpisodeTitle>
@@ -1978,7 +1991,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>11:05</StartTime>
+    <StartTime>11:15</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -1991,7 +2004,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>13:05</StartTime>
+    <StartTime>13:15</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -2004,7 +2017,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>15:15</StartTime>
+    <StartTime>15:30</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>EM-kvalifikation for kvinder</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -2017,7 +2030,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>17:30</StartTime>
+    <StartTime>17:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -2030,20 +2043,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>18:30</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>Basketligaen</Title>
-    <EpisodeTitle>Optakt til aftenens kamp</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Live</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14405-37b05e60-d89c-4651-92d9-5a51403291ee.jpg?temp_url_sig=fc1a4d8c3ba3dfb45a215a8f9141d76a961f6fb3&amp;temp_url_expires=4943688788</StillSceneUrl>
-    <ShortDescription>Optakt til aftenens kamp i Basketligaen direkte fra Næstved.</ShortDescription>
-    <LongDescription>Vi sender direkte fra Arena Næstved, hvor vi varmer op til aftenens kamp i Basketligaen mellem Team FOG Næstved og Horsens IC. Værter: Jonas Kvist Jepsen og Thomas Døssing.</LongDescription>
-  </Event>
-  <Event>
-    <Date>10/12/2026</Date>
-    <StartTime>18:55</StartTime>
+    <StartTime>18:45</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Team FOG Næstved-Horsens IC</EpisodeTitle>
@@ -2056,7 +2056,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>21:20</StartTime>
+    <StartTime>21:10</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Basketcheferne</Title>
     <EpisodeTitle>Debatprogram om dansk basketball</EpisodeTitle>
@@ -2069,7 +2069,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>22:25</StartTime>
+    <StartTime>22:15</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -2082,7 +2082,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>23:00</StartTime>
+    <StartTime>22:50</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -2095,7 +2095,7 @@
   </Event>
   <Event>
     <Date>10/12/2026</Date>
-    <StartTime>23:30</StartTime>
+    <StartTime>23:20</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -2108,7 +2108,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>00:10</StartTime>
+    <StartTime>00:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finaler i enerkajak</EpisodeTitle>
@@ -2121,7 +2121,7 @@
   </Event>
   <Event>
     <Date>11/12/2026</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>01:55</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
