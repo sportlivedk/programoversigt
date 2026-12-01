@@ -273,7 +273,7 @@
                 } else {
                     // Lige nu (Aktivt program)
                     let nowDisplayTitle = currentProgram.title;
-                    if (currentProgram.genre && currentProgram.genre.trim() !== '') {
+                    if (currentProgram.genre && currentProgram.genre.trim() !== '' && currentProgram.genre.trim().toLowerCase() !== 'sportsmagasin') {
                         nowDisplayTitle = currentProgram.genre + ": " + currentProgram.title;
                     }
                     document.getElementById('now-time').textContent = currentProgram.timeString;
@@ -284,7 +284,7 @@
                 // Næste
                 if (nextProgram) {
                     let nextDisplayTitle = nextProgram.title;
-                    if (nextProgram.genre && nextProgram.genre.trim() !== '') {
+                    if (nextProgram.genre && nextProgram.genre.trim() !== '' && nextProgram.genre.trim().toLowerCase() !== 'sportsmagasin') {
                         nextDisplayTitle = nextProgram.genre + ": " + nextProgram.title;
                     }
                     document.getElementById('next-time').textContent = nextProgram.timeString;
