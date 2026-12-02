@@ -1968,13 +1968,13 @@
     <StartTime>13:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Live</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>12/12/2026</Date>
@@ -1994,6 +1994,19 @@
     <StartTime>16:00</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Live</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>12/12/2026</Date>
+    <StartTime>17:00</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Bublik</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -2001,19 +2014,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Holger Rune (The Viking) og Alexander Bublik (The Bublik Enemy) fra Kasakhstan i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>12/12/2026</Date>
-    <StartTime>17:00</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Live</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>12/12/2026</Date>
@@ -2462,13 +2462,13 @@
     <StartTime>18:30</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>14/12/2026</Date>
@@ -2488,6 +2488,19 @@
     <StartTime>20:30</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>14/12/2026</Date>
+    <StartTime>21:30</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Bublik</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -2495,19 +2508,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Holger Rune (The Viking) og Alexander Bublik (The Bublik Enemy) fra Kasakhstan i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>14/12/2026</Date>
-    <StartTime>21:30</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>14/12/2026</Date>
@@ -2813,13 +2813,13 @@
     <StartTime>07:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>16/12/2026</Date>
@@ -2839,6 +2839,19 @@
     <StartTime>09:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>16/12/2026</Date>
+    <StartTime>10:55</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Bublik</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -2846,19 +2859,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Holger Rune (The Viking) og Alexander Bublik (The Bublik Enemy) fra Kasakhstan i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>16/12/2026</Date>
-    <StartTime>10:55</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>16/12/2026</Date>
@@ -3606,13 +3606,13 @@
     <StartTime>07:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
     <Status>Repeat</Status>
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>20/12/2026</Date>
@@ -3632,6 +3632,19 @@
     <StartTime>09:15</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem Félix Auger-Aliassime (The Gentle Warrior) fra Canada og hjemmebanestjernen Leo Borg (The Taurus) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>20/12/2026</Date>
+    <StartTime>10:15</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Bublik</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -3639,19 +3652,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Holger Rune (The Viking) og Alexander Bublik (The Bublik Enemy) fra Kasakhstan i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>20/12/2026</Date>
-    <StartTime>10:15</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>20/12/2026</Date>
