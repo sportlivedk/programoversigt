@@ -1,240 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <EPG>
   <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>07:05</StartTime>
-    <PrimaryGenre>Volleyball</PrimaryGenre>
-    <Title>EM for herrer</Title>
-    <EpisodeTitle>Frankrig-Polen</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14333-0bbc0a90-2f29-4329-9db3-7b1c14a79c18.jpg?temp_url_sig=049cf8c03f745b567c07671fb4a781ae8c744ba9&amp;temp_url_expires=4942735122</StillSceneUrl>
-    <ShortDescription>Finale ved EM-slutrunden fra Milano i Italien.</ShortDescription>
-    <LongDescription>EM-slutrunden i volleyball for herrer kulminerer med den store finale, som står mellem Frankrig og Polen. Kampen spilles i Unipol Forum di Assago i Milano og kommenteres af Peter Jørgensen og Mads Ditlevsen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>09:35</StartTime>
-    <PrimaryGenre>Beachvolley</PrimaryGenre>
-    <Title>Danish Beachvolley Tour</Title>
-    <EpisodeTitle>Reportage fra sæsonfinalerne</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14253-dee6210b-4cc9-4f49-beca-efb3fd3257d4.jpg?temp_url_sig=18c2b336a0b0d57aa6c6c93dc9fda4be97d8c88c&amp;temp_url_expires=4941090681</StillSceneUrl>
-    <ShortDescription>Reportage fra finalerne på Kongens Nytorv i København.</ShortDescription>
-    <LongDescription>Reportage fra Kongens Nytorv i København, hvor sæsonens bedste kvinde- og herrehold kæmpede om titlen som årets Tour-mestre på Danish Beachvolley Tour søndag d. 9. august. Reporter: Jørn Husum.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>10:20</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajakmaraton</Title>
-    <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-8aaf6894-0686-4f76-a7cb-a5f7bdba8792.jpg?temp_url_sig=376b5a73b1b511ab27452549d73a32706d30d204&amp;temp_url_expires=4948523550</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
-    <LongDescription>Damernes K1-løb med bl.a. danske Pernille Hostrup ved verdensmesterskaberne i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>10:50</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajakmaraton</Title>
-    <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-c3afb0bd-0b67-4ed5-8abb-41fb2d9b3b23.jpg?temp_url_sig=82731611a56d0ba6efcc6204b4127d3f488614ef&amp;temp_url_expires=4948523566</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
-    <LongDescription>Herrernes K1-løb med bl.a. danske Philip Knudsen og forsvarende verdensmester Mads Brandt Pedersen ved VM i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>11:30</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajakmaraton</Title>
-    <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-c3afb0bd-0b67-4ed5-8abb-41fb2d9b3b23.jpg?temp_url_sig=82731611a56d0ba6efcc6204b4127d3f488614ef&amp;temp_url_expires=4948523566</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
-    <LongDescription>Herrernes K2-løb med bl.a. danske Mads Brandt Pedersen, Philip Knudsen, Valdemar Jørgensen og Jonathan Dagnæs ved verdensmesterskaberne i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>12:10</StartTime>
-    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
-    <Title>Overtime</Title>
-    <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo>4</EpisodeNo>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14371-9a1f2d68-ec15-418a-990e-fc3f945e5577.jpg?temp_url_sig=4b0738e65c805d96805a883d07c941f798a29c9c&amp;temp_url_expires=4951188626</StillSceneUrl>
-    <ShortDescription>Jonas Kvist Jepsen og Thomas Døssing stiller skarpt på Basketligaen.</ShortDescription>
-    <LongDescription>Basketligaen er nået halvvejs i sæsonen, og i magasinet Overtime gør Jonas Kvist Jepsen og Thomas Døssing status og ser nærmere på de største og vigtigste historier fra ligaen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>13:15</StartTime>
-    <PrimaryGenre>Padel</PrimaryGenre>
-    <Title>Fodboldspillernes DM</Title>
-    <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14718-4780f6a2-31f7-49b1-b9c7-2968e5e770fa.jpg?temp_url_sig=9f8268d15eb677899b42cb0288f686c0566e2842&amp;temp_url_expires=4946706245</StillSceneUrl>
-    <ShortDescription>Danmarksmesterskabet i padel for tidligere fodboldspillere.</ShortDescription>
-    <LongDescription>Vejle Padelcenter dannede d. 6. oktober rammen om tredje udgave af Fodboldspillernes DM i Padel, hvor tidligere professionelle spillere, som har lagt støvlerne på hylden, greb padelketsjerne til fordel for Børnecancerfonden. Reporter: Thomas Sønnichsen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>13:50</StartTime>
-    <PrimaryGenre>Padel</PrimaryGenre>
-    <Title>CUPRA FIP Tour</Title>
-    <EpisodeTitle>FIP Bronze Copenhagen, indledende runde</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14625-7fa18e73-9d1a-48a3-b551-3fc4573935d6.jpg?temp_url_sig=03b6721ab0ae7f17e1d5b5dedb5466775f348d78&amp;temp_url_expires=4945422355</StillSceneUrl>
-    <ShortDescription>International padelturnering i Racket Club Taastrup.</ShortDescription>
-    <LongDescription>FIP Bronze Copenhagen er et stop på det Internationale padelforbunds verdensturnering CUPRA FIP Tour, og ved turneringen i Racket Club Taastrup er der 12.000 euro i præmiepuljen samt 32 deltagende par på både herre- og damesiden. Kommentatorer: Martin Kring og Daniel Sønderby.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>18:30</StartTime>
-    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
-    <Title>DM i disc golf</Title>
-    <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14622-995479ae-0e65-4890-97d9-028198aedc26.jpg?temp_url_sig=614072b6f147bf9df602e353b0f06a11e000a77f&amp;temp_url_expires=4945418567</StillSceneUrl>
-    <ShortDescription>Reportage fra årets individuelle DM i disc golf for PRO-spillere.</ShortDescription>
-    <LongDescription>Vi var med, da årets individuelle DM i disc golf for PRO-spillere blev afviklet i Valbyparken den sidste weekend i september med nogle af Danmarks absolut bedste disc-kastere. Stævnet er sanktioneret som en A-event - det næsthøjeste niveau under det internationale forbund PDGA. Reporter: Jørn Husum.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>19:10</StartTime>
-    <PrimaryGenre>Sportsmagasin</PrimaryGenre>
-    <Title>Årets sportspræstation på SPORT LIVE</Title>
-    <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14831-c6eb6764-e622-4f7c-a90f-a90a3ea4529e.jpg?temp_url_sig=ffb43ec415ef8e42389c1e9b12ef200ec41ff3db&amp;temp_url_expires=4950863693</StillSceneUrl>
-    <ShortDescription>Hvem leverede den største præstation på SPORT LIVE i det forgangne år?</ShortDescription>
-    <LongDescription>I denne årskavalkade giver vi vores bud på de 12 mest betydningsfulde danske sportspræstationer på SPORT LIVE i 2026 inden for bl.a. basketball, fodbold, futsal, boksning og bordtennis - og nu er det op til seerne at afgøre, hvilken der skal kåres som årets absolut største præstation. Vært: Jonas Kvist Jepsen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>20:15</StartTime>
-    <PrimaryGenre>Boksning</PrimaryGenre>
-    <Title>Cherneka Johnson-Dina Thorslund</Title>
-    <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
-    <Season/>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14186-ae2d8482-2d93-4176-ae2a-f5b67ce08e80.jpg?temp_url_sig=add0b54ae903af280c506ff91897f64ab8b9bd5c&amp;temp_url_expires=4939451230</StillSceneUrl>
-    <ShortDescription>VM-titelkamp mellem Dina Thorslund og Cherneka Johnson fra Orlando, Florida.</ShortDescription>
-    <LongDescription>Ubesejrede Dina Thorslund møder australske Cherneka Johnson i kampen om hele fire VM-bælter i bantamvægt ved stævnet MVPW 05 på Caribe Royale i Orlando, Florida. Kommentatorer: Jonas Kvist Jepsen og Oliver Møllenberg.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>21:05</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>FIBA Europe Cup</Title>
-    <EpisodeTitle>Bakken Bears-Lions de Genève</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
-    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den syvende af ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af Lions de Genève fra Schweiz. Kampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Peter Jørgensen og Jens Jensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>07/12/2026</Date>
-    <StartTime>23:30</StartTime>
-    <PrimaryGenre>Squash</PrimaryGenre>
-    <Title>Senior Grand Prix 3</Title>
-    <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14838-e89fc997-ab75-4c13-95c3-e0c37c065a51.jpg?temp_url_sig=95e3cd77580eb693e249da81e227a9f095232bbd&amp;temp_url_expires=4949044800</StillSceneUrl>
-    <ShortDescription>Reportage fra sæsonens tredje Senior Grand Prix-turnering.</ShortDescription>
-    <LongDescription>Vi var med, da årets tredje Senior Grand Prix blev afviklet d. 7. november hos Herlev/Hjorten Squash i Skinderskovhallen, hvor nogle af Danmarks bedste squashspillere kæmpede om DM-point. Reporter: Jørn Husum.</LongDescription>
-  </Event>
-  <Event>
-    <Date>08/12/2026</Date>
-    <StartTime>00:10</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajaksprint</Title>
-    <EpisodeTitle>Indledende heats i enerkajak</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14221-5679a242-8aee-449e-a419-f327db81bc98.jpg?temp_url_sig=3390660921e8916ec315c9672d3d38c0e5d01934&amp;temp_url_expires=4940303948</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajaksprint fra Poznan i Polen.</ShortDescription>
-    <LongDescription>Poznan i Polen danner rammen om verdensmesterskaberne i kano- og kajaksprint, og vi følger danske Thorbjørn Rasks jagt på VM-medaljer i enerkajakken. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>08/12/2026</Date>
-    <StartTime>01:00</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajaksprint</Title>
-    <EpisodeTitle>Semifinaler i enerkajak</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14221-5679a242-8aee-449e-a419-f327db81bc98.jpg?temp_url_sig=3390660921e8916ec315c9672d3d38c0e5d01934&amp;temp_url_expires=4940303948</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajaksprint fra Poznan i Polen.</ShortDescription>
-    <LongDescription>Poznan i Polen danner rammen om verdensmesterskaberne i kano- og kajaksprint, og vi følger danske Thorbjørn Rasks jagt på VM-medaljer i enerkajakken. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>08/12/2026</Date>
-    <StartTime>01:35</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajaksprint</Title>
-    <EpisodeTitle>Finaler i enerkajak</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14221-5679a242-8aee-449e-a419-f327db81bc98.jpg?temp_url_sig=3390660921e8916ec315c9672d3d38c0e5d01934&amp;temp_url_expires=4940303948</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajaksprint fra Poznan i Polen.</ShortDescription>
-    <LongDescription>Poznan i Polen danner rammen om verdensmesterskaberne i kano- og kajaksprint, og vi følger danske Thorbjørn Rasks jagt på VM-medaljer i enerkajakken. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>08/12/2026</Date>
-    <StartTime>01:55</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajaksprint</Title>
-    <EpisodeTitle>Finale i enerkajak</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14221-5679a242-8aee-449e-a419-f327db81bc98.jpg?temp_url_sig=3390660921e8916ec315c9672d3d38c0e5d01934&amp;temp_url_expires=4940303948</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajaksprint fra Poznan i Polen.</ShortDescription>
-    <LongDescription>Poznan i Polen danner rammen om verdensmesterskaberne i kano- og kajaksprint, og vi følger danske Thorbjørn Rasks jagt på VM-medaljer i enerkajakken. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>08/12/2026</Date>
-    <StartTime>02:05</StartTime>
-    <PrimaryGenre/>
-    <Title>Godnat</Title>
-    <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
-    <Season>1</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl/>
-    <ShortDescription/>
-    <LongDescription/>
-  </Event>
-  <Event>
     <Date>08/12/2026</Date>
     <StartTime>07:05</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
@@ -1032,6 +798,19 @@
     <StartTime>13:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Live</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem hollandske Tallon Griekspoor (Dutch Dynamite) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>12/12/2026</Date>
+    <StartTime>15:00</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -1039,19 +818,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>12/12/2026</Date>
-    <StartTime>15:00</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Stefanos Tsitsipas-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Live</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem græske Stefanos Tsitsipas (El Greco) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>12/12/2026</Date>
@@ -1526,6 +1292,19 @@
     <StartTime>18:30</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem hollandske Tallon Griekspoor (Dutch Dynamite) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>14/12/2026</Date>
+    <StartTime>19:35</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -1533,19 +1312,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>14/12/2026</Date>
-    <StartTime>19:35</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Stefanos Tsitsipas-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem græske Stefanos Tsitsipas (El Greco) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>14/12/2026</Date>
@@ -1877,6 +1643,19 @@
     <StartTime>07:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem hollandske Tallon Griekspoor (Dutch Dynamite) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>16/12/2026</Date>
+    <StartTime>08:55</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -1884,19 +1663,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>16/12/2026</Date>
-    <StartTime>08:55</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Stefanos Tsitsipas-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem græske Stefanos Tsitsipas (El Greco) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>16/12/2026</Date>
@@ -2670,6 +2436,19 @@
     <StartTime>07:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem hollandske Tallon Griekspoor (Dutch Dynamite) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>20/12/2026</Date>
+    <StartTime>08:15</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -2677,19 +2456,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>20/12/2026</Date>
-    <StartTime>08:15</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Stefanos Tsitsipas-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem græske Stefanos Tsitsipas (El Greco) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>20/12/2026</Date>
@@ -3242,6 +3008,19 @@
     <StartTime>07:20</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
+    <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
+    <Season>2026</Season>
+    <EpisodeNo/>
+    <Status>Repeat</Status>
+    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
+    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
+    <LongDescription>Kvartfinale mellem hollandske Tallon Griekspoor (Dutch Dynamite) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
+  </Event>
+  <Event>
+    <Date>23/12/2026</Date>
+    <StartTime>08:25</StartTime>
+    <PrimaryGenre>Tennis</PrimaryGenre>
+    <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
     <Season>2026</Season>
     <EpisodeNo/>
@@ -3249,19 +3028,6 @@
     <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
     <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
     <LongDescription>Kvartfinale mellem Brandon Nakashima (The Blade) fra USA og russiske Andrey Rublev (Rublo) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>23/12/2026</Date>
-    <StartTime>08:25</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Stefanos Tsitsipas-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-b058c76b-30b0-40eb-95c8-1d6fa82e4c2c.jpg?temp_url_sig=efbd82645d9f62436647afa428b63b0985561b3c&amp;temp_url_expires=4951995131</StillSceneUrl>
-    <ShortDescription>Sæsonens sidste runde af Ultimate Tennis Showdown fra Göteborg.</ShortDescription>
-    <LongDescription>Kvartfinale mellem græske Stefanos Tsitsipas (El Greco) og franske Ugo Humbert (The Commander) i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
   </Event>
   <Event>
     <Date>23/12/2026</Date>
