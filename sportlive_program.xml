@@ -1,162 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <EPG>
   <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>07:00</StartTime>
-    <PrimaryGenre>Bordtennis</PrimaryGenre>
-    <Title>WTT Finals Hong Kong</Title>
-    <EpisodeTitle>Hugo Calderano-Shunsuke Togami</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-15090-0f69c151-4afa-42bb-a892-6c9f7e34655f.jpg?temp_url_sig=3eeab13eaf4fc0f0c66b76d654362c786122c3f5&amp;temp_url_expires=4950849375</StillSceneUrl>
-    <ShortDescription>Herrernes finalekamp ved WTT Finals Hong Kong.</ShortDescription>
-    <LongDescription>Herrernes finale mellem brasilianske Hugo Calderano og japanske Shunsuke Togami ved det store finalestævne WTT Finals Hong Kong, hvor kun verdens absolut bedste bordtennisspillere deltager. Kampen afvikles i Kai Tak Arena i Kowloon City og kommenteres af Mads Knudsen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>08:15</StartTime>
-    <PrimaryGenre>Futsal</PrimaryGenre>
-    <Title>VM-kvalifikation</Title>
-    <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-13153-78116012-5d20-4abc-b4c5-e98bef03bbe3.jpg?temp_url_sig=fb44f69c6e4fa394334ba49d4ab0684a1ea1087b&amp;temp_url_expires=4929688691</StillSceneUrl>
-    <ShortDescription>Anden kvalifikationsrunde til futsal-VM i 2028.</ShortDescription>
-    <LongDescription>I den næstsidste af fire kampe i anden kvalifikationsrunde til futsal-VM i 2028 tager Danmark imod Portugal til returkamp på hjemmebane i Sydjysk Sparekasse Skansen i Sønderborg. Kommentatorer: Mads Knudsen og Dennis Skipper.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>10:35</StartTime>
-    <PrimaryGenre>Fodbold</PrimaryGenre>
-    <Title>Coppa Italia</Title>
-    <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14322-d58df55f-47fa-4530-a82b-2e01eaea2fe4.jpg?temp_url_sig=fc7f0433c19b3c74560ac6207f8185785bde4ed5&amp;temp_url_expires=4942306257</StillSceneUrl>
-    <ShortDescription>1/8-finale i den italienske pokalturnering fra Stadio Renato Dall'Ara i Bologna.</ShortDescription>
-    <LongDescription>Bologna og danske Jens Odgaard tørner sammen med Palermo i 1/8-finalen i den italienske pokalturnering Coppa Italia. Kampen spilles på Stadio Renato Dall'Ara i Bologna og kommenteres af Martin Kring.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>12:50</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>FIBA Europe Cup</Title>
-    <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14681-15a8f2bf-3b80-4bdb-9f8f-b05a8a8c8013.jpg?temp_url_sig=c837cd498a90e48f93385a77c8342dc4403fa1b7&amp;temp_url_expires=4946003571</StillSceneUrl>
-    <ShortDescription>Gruppekamp i FIBA Europe Cup fra Aarhus.</ShortDescription>
-    <LongDescription>I den næstsidste af de ti gruppekampe i FIBA Europe Cup får Bakken Bears besøg af BC Prievidza fra Slovakiet. Kampen spilles i Vejlby-Risskov Hallen i Aarhus og kommenteres af Mads Knudsen og Jens Jensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>15:00</StartTime>
-    <PrimaryGenre>Basketball</PrimaryGenre>
-    <Title>Basketligaen</Title>
-    <EpisodeTitle>BC Copenhagen-BMS Herlev</EpisodeTitle>
-    <Season>2026-27</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14404-a3f7d584-1705-4677-a144-7d26db86f954.jpg?temp_url_sig=cb51d95dc71cc870cd644a397a789e777f9dd7fe&amp;temp_url_expires=4943688350</StillSceneUrl>
-    <ShortDescription>BC Copenhagen får besøg af BMS Herlev i Valbyhallen.</ShortDescription>
-    <LongDescription>Ugens tv-kamp i Basketligaen er et ægte hovedstadsopgør mellem BC Copenhagen og BMS Herlev, som mødes i Valbyhallen. Kommentatorer: Jonas Kvist Jepsen og Pascal Colman.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>17:20</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
-    <LongDescription>Félix Auger-Aliassime fra Canada møder franske Ugo Humbert i den første af de to semifinaler ved sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>18:15</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Semifinale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
-    <LongDescription>Holger Rune møder Brandon Nakashima fra USA i den anden af de to semifinaler i sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>19:35</StartTime>
-    <PrimaryGenre>Tennis</PrimaryGenre>
-    <Title>UTS Gothenburg</Title>
-    <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14893-dc80b13f-206a-49dc-9895-9605ca125f4d.jpg?temp_url_sig=cc09ccece0ec65f79b71df73aad26772a96bae04&amp;temp_url_expires=4952675039</StillSceneUrl>
-    <ShortDescription>Finale ved Ultimate Tennis Showdown i Göteborg.</ShortDescription>
-    <LongDescription>Brandon Nakashima (The Blade) fra USA møder franske Ugo Humbert (The Commander) i finalen ved sæsonens sidste runde af Ultimate Tennis Showdown, hvor otte af verdens bedste tennisspillere kæmper om titlen som årets UTS-mester. Sverige er vært for turneringen, som spilles i Scandinavium i Göteborg. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>20:40</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajakmaraton</Title>
-    <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-8aaf6894-0686-4f76-a7cb-a5f7bdba8792.jpg?temp_url_sig=376b5a73b1b511ab27452549d73a32706d30d204&amp;temp_url_expires=4948523550</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
-    <LongDescription>Damernes K1-løb med bl.a. danske Pernille Hostrup ved verdensmesterskaberne i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>21:10</StartTime>
-    <PrimaryGenre>Kajak</PrimaryGenre>
-    <Title>VM i kajakmaraton</Title>
-    <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14802-c3afb0bd-0b67-4ed5-8abb-41fb2d9b3b23.jpg?temp_url_sig=82731611a56d0ba6efcc6204b4127d3f488614ef&amp;temp_url_expires=4948523566</StillSceneUrl>
-    <ShortDescription>Verdensmesterskaberne i kajakmaraton fra Argentina.</ShortDescription>
-    <LongDescription>Herrernes K1-løb med bl.a. danske Philip Knudsen og forsvarende verdensmester Mads Brandt Pedersen ved VM i kajakmaraton fra Gualeguaychu i det østlige Argentina. Kommentator: Peter Jørgensen.</LongDescription>
-  </Event>
-  <Event>
-    <Date>17/12/2026</Date>
-    <StartTime>21:55</StartTime>
-    <PrimaryGenre>Boksning</PrimaryGenre>
-    <Title>Herlev Fight Night</Title>
-    <EpisodeTitle>Dansk eliteboksestævne</EpisodeTitle>
-    <Season>2026</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl>https://storage.waw.cloud.ovh.net/v1/AUTH_5e22e38acf504bc39bd8b4287f32f111/gfx/title-14717-8007e65a-94b2-4d4c-9faf-b7e07f91f918.jpg?temp_url_sig=69ca4454b5d9d9823301a7c24c1602144b642aab&amp;temp_url_expires=4946703422</StillSceneUrl>
-    <ShortDescription>Den 11. udgave af Herlev Fight Night i Herlev Hallen.</ShortDescription>
-    <LongDescription>Herlev Boxing præsenterer den 11. udgave af Herlev Fight Night med boksning på højeste niveau. Aftenen byder på 14-16 kampe i olympisk eliteboksning med nogle af Danmarks og Nordens bedste boksere i ringen. Stævnet finder sted i Herlev Hallen og kommenteres af Peter Jørgensen og Ahmad El Ahmad.</LongDescription>
-  </Event>
-  <Event>
-    <Date>18/12/2026</Date>
-    <StartTime>02:20</StartTime>
-    <PrimaryGenre/>
-    <Title>Godnat</Title>
-    <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
-    <Season>1</Season>
-    <EpisodeNo/>
-    <Status>Repeat</Status>
-    <StillSceneUrl/>
-    <ShortDescription/>
-    <LongDescription/>
-  </Event>
-  <Event>
     <Date>18/12/2026</Date>
     <StartTime>07:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
@@ -171,7 +15,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>09:10</StartTime>
+    <StartTime>09:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -184,7 +28,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>09:55</StartTime>
+    <StartTime>09:50</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -197,7 +41,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>10:55</StartTime>
+    <StartTime>10:50</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BC Copenhagen-BMS Herlev</EpisodeTitle>
@@ -210,7 +54,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>13:15</StartTime>
+    <StartTime>13:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -223,7 +67,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>14:05</StartTime>
+    <StartTime>14:00</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -236,7 +80,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>15:00</StartTime>
+    <StartTime>14:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -249,7 +93,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>16:20</StartTime>
+    <StartTime>16:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -262,7 +106,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>17:25</StartTime>
+    <StartTime>17:20</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -275,7 +119,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>18:05</StartTime>
+    <StartTime>18:00</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -288,7 +132,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>18:45</StartTime>
+    <StartTime>18:35</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -301,7 +145,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>20:55</StartTime>
+    <StartTime>20:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -314,7 +158,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>21:35</StartTime>
+    <StartTime>21:25</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Gala de Boxe record D'EOTTM</Title>
     <EpisodeTitle>Oliver Zaren-Osleys Iglesias</EpisodeTitle>
@@ -327,7 +171,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>22:25</StartTime>
+    <StartTime>22:15</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -340,7 +184,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>23:15</StartTime>
+    <StartTime>23:05</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -353,7 +197,7 @@
   </Event>
   <Event>
     <Date>18/12/2026</Date>
-    <StartTime>23:55</StartTime>
+    <StartTime>23:40</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
@@ -366,7 +210,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>01:55</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -444,7 +288,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>15:10</StartTime>
+    <StartTime>15:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -457,7 +301,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>17:30</StartTime>
+    <StartTime>17:25</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BC Copenhagen-BMS Herlev</EpisodeTitle>
@@ -470,7 +314,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>19:55</StartTime>
+    <StartTime>19:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -483,7 +327,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>20:55</StartTime>
+    <StartTime>20:45</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -496,7 +340,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>21:30</StartTime>
+    <StartTime>21:20</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -509,7 +353,7 @@
   </Event>
   <Event>
     <Date>19/12/2026</Date>
-    <StartTime>22:05</StartTime>
+    <StartTime>21:55</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Danish Fight Night</Title>
     <EpisodeTitle>Professionelt boksestævne</EpisodeTitle>
@@ -522,7 +366,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>01:10</StartTime>
+    <StartTime>00:55</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Semifinaler i enerkajak</EpisodeTitle>
@@ -535,7 +379,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>01:45</StartTime>
+    <StartTime>01:30</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finaler i enerkajak</EpisodeTitle>
@@ -548,7 +392,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>01:50</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finale i enerkajak</EpisodeTitle>
@@ -561,7 +405,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>02:15</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -574,7 +418,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:15</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
@@ -587,7 +431,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>08:10</StartTime>
+    <StartTime>08:20</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
@@ -600,7 +444,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>09:15</StartTime>
+    <StartTime>09:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
@@ -613,7 +457,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>10:25</StartTime>
+    <StartTime>10:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -626,7 +470,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>11:15</StartTime>
+    <StartTime>11:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -639,7 +483,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>12:05</StartTime>
+    <StartTime>12:15</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -652,7 +496,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>13:25</StartTime>
+    <StartTime>13:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -665,7 +509,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>14:35</StartTime>
+    <StartTime>14:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -678,7 +522,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>15:15</StartTime>
+    <StartTime>15:25</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -691,7 +535,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>15:45</StartTime>
+    <StartTime>15:55</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -704,7 +548,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>16:25</StartTime>
+    <StartTime>16:30</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -717,7 +561,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>16:55</StartTime>
+    <StartTime>17:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -730,7 +574,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>17:35</StartTime>
+    <StartTime>17:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -743,7 +587,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>18:15</StartTime>
+    <StartTime>18:20</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -756,7 +600,7 @@
   </Event>
   <Event>
     <Date>20/12/2026</Date>
-    <StartTime>18:55</StartTime>
+    <StartTime>19:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BC Copenhagen-BMS Herlev</EpisodeTitle>
@@ -847,7 +691,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>10:35</StartTime>
+    <StartTime>10:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -873,7 +717,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>16:20</StartTime>
+    <StartTime>16:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -886,7 +730,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>18:25</StartTime>
+    <StartTime>18:20</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -899,7 +743,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>19:10</StartTime>
+    <StartTime>19:00</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Herlev Fight Night</Title>
     <EpisodeTitle>Dansk eliteboksestævne</EpisodeTitle>
@@ -912,7 +756,7 @@
   </Event>
   <Event>
     <Date>21/12/2026</Date>
-    <StartTime>23:40</StartTime>
+    <StartTime>23:25</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -925,7 +769,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>00:15</StartTime>
+    <StartTime>00:05</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
@@ -938,7 +782,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>02:30</StartTime>
+    <StartTime>02:15</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -951,7 +795,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Sverige (m)</EpisodeTitle>
@@ -964,7 +808,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>07:35</StartTime>
+    <StartTime>07:45</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
@@ -977,7 +821,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>08:10</StartTime>
+    <StartTime>08:15</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -990,7 +834,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>10:20</StartTime>
+    <StartTime>10:25</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -1003,7 +847,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>10:55</StartTime>
+    <StartTime>11:05</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -1016,7 +860,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>12:55</StartTime>
+    <StartTime>13:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -1029,7 +873,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>15:20</StartTime>
+    <StartTime>15:25</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -1094,7 +938,7 @@
   </Event>
   <Event>
     <Date>22/12/2026</Date>
-    <StartTime>23:45</StartTime>
+    <StartTime>23:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Semifinaler i enerkajak</EpisodeTitle>
@@ -1133,7 +977,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>07:10</StartTime>
+    <StartTime>07:20</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Tallon Griekspoor-Ugo Humbert</EpisodeTitle>
@@ -1146,7 +990,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>08:20</StartTime>
+    <StartTime>08:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
@@ -1159,7 +1003,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>09:25</StartTime>
+    <StartTime>09:30</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Leo Borg</EpisodeTitle>
@@ -1172,7 +1016,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>10:35</StartTime>
+    <StartTime>10:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -1185,7 +1029,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>11:25</StartTime>
+    <StartTime>11:30</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -1211,7 +1055,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>14:40</StartTime>
+    <StartTime>14:45</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -1224,7 +1068,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>15:15</StartTime>
+    <StartTime>15:20</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1237,7 +1081,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>15:55</StartTime>
+    <StartTime>16:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -1263,7 +1107,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>20:35</StartTime>
+    <StartTime>20:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -1276,7 +1120,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>21:05</StartTime>
+    <StartTime>21:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -1289,7 +1133,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>21:40</StartTime>
+    <StartTime>21:45</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -1302,7 +1146,7 @@
   </Event>
   <Event>
     <Date>23/12/2026</Date>
-    <StartTime>22:10</StartTime>
+    <StartTime>22:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -1354,7 +1198,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>01:10</StartTime>
+    <StartTime>01:15</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -1393,7 +1237,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1406,7 +1250,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>07:40</StartTime>
+    <StartTime>07:45</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -1419,7 +1263,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>09:20</StartTime>
+    <StartTime>09:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Tallon Griekspoor-Alexander Blockx</EpisodeTitle>
@@ -1510,7 +1354,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>20:05</StartTime>
+    <StartTime>20:00</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -1523,7 +1367,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>22:10</StartTime>
+    <StartTime>22:05</StartTime>
     <PrimaryGenre>Bordtennis</PrimaryGenre>
     <Title>United States Smash</Title>
     <EpisodeTitle>Anders Lind-Adrien Rassenfosse</EpisodeTitle>
@@ -1536,7 +1380,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>22:55</StartTime>
+    <StartTime>22:50</StartTime>
     <PrimaryGenre>Bordtennis</PrimaryGenre>
     <Title>United States Smash</Title>
     <EpisodeTitle>Anders Lind-Wang Chuqin</EpisodeTitle>
@@ -1549,7 +1393,7 @@
   </Event>
   <Event>
     <Date>24/12/2026</Date>
-    <StartTime>23:45</StartTime>
+    <StartTime>23:40</StartTime>
     <PrimaryGenre>Bordtennis</PrimaryGenre>
     <Title>United States Smash</Title>
     <EpisodeTitle>Anders Lind-Sora Matsushima</EpisodeTitle>
@@ -1562,7 +1406,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>00:25</StartTime>
+    <StartTime>00:20</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Indledende heats i enerkajak</EpisodeTitle>
@@ -1575,7 +1419,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>01:15</StartTime>
+    <StartTime>01:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Semifinaler i enerkajak</EpisodeTitle>
@@ -1588,7 +1432,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>01:45</StartTime>
+    <StartTime>01:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finaler i enerkajak</EpisodeTitle>
@@ -1601,7 +1445,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finale i enerkajak</EpisodeTitle>
@@ -1614,7 +1458,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>02:10</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -1679,7 +1523,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>15:40</StartTime>
+    <StartTime>15:35</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -1705,7 +1549,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>16:55</StartTime>
+    <StartTime>16:50</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -1718,7 +1562,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>19:00</StartTime>
+    <StartTime>18:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -1731,7 +1575,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>20:00</StartTime>
+    <StartTime>19:55</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -1744,7 +1588,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>22:30</StartTime>
+    <StartTime>22:20</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1757,7 +1601,7 @@
   </Event>
   <Event>
     <Date>25/12/2026</Date>
-    <StartTime>23:10</StartTime>
+    <StartTime>23:00</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Danish Fight Night</Title>
     <EpisodeTitle>Professionelt boksestævne</EpisodeTitle>
@@ -1770,7 +1614,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>02:15</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -1822,7 +1666,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>12:10</StartTime>
+    <StartTime>12:05</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Sverige (m)</EpisodeTitle>
@@ -1848,7 +1692,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>13:15</StartTime>
+    <StartTime>13:10</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Estland-Sverige (m)</EpisodeTitle>
@@ -1861,7 +1705,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>13:50</StartTime>
+    <StartTime>13:45</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -1874,7 +1718,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>16:20</StartTime>
+    <StartTime>16:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -1887,7 +1731,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>17:00</StartTime>
+    <StartTime>16:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -1900,7 +1744,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>17:50</StartTime>
+    <StartTime>17:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -1913,7 +1757,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>18:45</StartTime>
+    <StartTime>18:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -1926,7 +1770,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>20:05</StartTime>
+    <StartTime>19:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -1939,7 +1783,7 @@
   </Event>
   <Event>
     <Date>26/12/2026</Date>
-    <StartTime>21:10</StartTime>
+    <StartTime>21:00</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>MVPW 05 - Johnson vs. Thorslund</Title>
     <EpisodeTitle>VM-titelstævne fra Orlando i Florida</EpisodeTitle>
@@ -1952,7 +1796,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>00:20</StartTime>
+    <StartTime>00:05</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Italien-Danmark</EpisodeTitle>
@@ -1965,7 +1809,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>02:10</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -1978,7 +1822,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>Elitedivisionen</Title>
     <EpisodeTitle>KB Tennis-Gentofte (m)</EpisodeTitle>
@@ -1991,7 +1835,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>10:45</StartTime>
+    <StartTime>10:50</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -2004,7 +1848,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>11:20</StartTime>
+    <StartTime>11:30</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -2017,7 +1861,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>11:55</StartTime>
+    <StartTime>12:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -2030,7 +1874,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>12:30</StartTime>
+    <StartTime>12:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -2043,7 +1887,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>13:00</StartTime>
+    <StartTime>13:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -2056,7 +1900,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>13:45</StartTime>
+    <StartTime>13:50</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -2069,7 +1913,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>14:25</StartTime>
+    <StartTime>14:30</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -2082,7 +1926,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>16:00</StartTime>
+    <StartTime>16:05</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -2121,7 +1965,7 @@
   </Event>
   <Event>
     <Date>27/12/2026</Date>
-    <StartTime>21:20</StartTime>
+    <StartTime>21:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -2173,7 +2017,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>01:50</StartTime>
+    <StartTime>01:45</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -2186,7 +2030,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>02:25</StartTime>
+    <StartTime>02:20</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -2199,7 +2043,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Danmark-Holland</EpisodeTitle>
@@ -2212,7 +2056,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>09:00</StartTime>
+    <StartTime>09:05</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Danmark-Serbien</EpisodeTitle>
@@ -2225,7 +2069,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>11:55</StartTime>
+    <StartTime>12:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -2238,7 +2082,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>13:00</StartTime>
+    <StartTime>13:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -2251,7 +2095,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>13:40</StartTime>
+    <StartTime>13:45</StartTime>
     <PrimaryGenre>Dart</PrimaryGenre>
     <Title>Denmark Open</Title>
     <EpisodeTitle>Finaler 2026</EpisodeTitle>
@@ -2264,7 +2108,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>17:10</StartTime>
+    <StartTime>17:15</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Norge-Estland (k)</EpisodeTitle>
@@ -2277,7 +2121,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>17:45</StartTime>
+    <StartTime>17:50</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Estland-Sverige (m)</EpisodeTitle>
@@ -2290,7 +2134,7 @@
   </Event>
   <Event>
     <Date>28/12/2026</Date>
-    <StartTime>18:20</StartTime>
+    <StartTime>18:25</StartTime>
     <PrimaryGenre>Bordtennis</PrimaryGenre>
     <Title>Bordtennisligaen for herrer</Title>
     <EpisodeTitle>Roskilde BTK 61-Næstved Bordtennis</EpisodeTitle>
@@ -2355,7 +2199,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Bakken Bears-Team FOG Næstved</EpisodeTitle>
@@ -2368,7 +2212,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>09:45</StartTime>
+    <StartTime>09:55</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Team FOG Næstved-Bakken Bears</EpisodeTitle>
@@ -2381,7 +2225,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>12:15</StartTime>
+    <StartTime>12:20</StartTime>
     <PrimaryGenre>Beachvolley</PrimaryGenre>
     <Title>Danish Beachvolley Tour</Title>
     <EpisodeTitle>Reportage fra sæsonfinalerne</EpisodeTitle>
@@ -2394,7 +2238,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>13:00</StartTime>
+    <StartTime>13:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>Elitedivisionen</Title>
     <EpisodeTitle>KB Tennis-Gentofte (m)</EpisodeTitle>
@@ -2407,7 +2251,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>16:40</StartTime>
+    <StartTime>16:45</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -2420,7 +2264,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>17:10</StartTime>
+    <StartTime>17:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -2433,7 +2277,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>17:50</StartTime>
+    <StartTime>17:55</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -2459,7 +2303,7 @@
   </Event>
   <Event>
     <Date>29/12/2026</Date>
-    <StartTime>19:00</StartTime>
+    <StartTime>19:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -2589,7 +2433,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>12:15</StartTime>
+    <StartTime>12:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -2602,7 +2446,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>14:20</StartTime>
+    <StartTime>14:15</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Pokalfinale for herrer</Title>
     <EpisodeTitle>Randers Cimbria-Team FOG Næstved</EpisodeTitle>
@@ -2615,7 +2459,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>17:00</StartTime>
+    <StartTime>16:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Basketcheferne</Title>
     <EpisodeTitle>Debatprogram om dansk basketball</EpisodeTitle>
@@ -2628,7 +2472,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>18:05</StartTime>
+    <StartTime>18:00</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -2641,7 +2485,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>18:55</StartTime>
+    <StartTime>18:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -2654,7 +2498,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>20:05</StartTime>
+    <StartTime>19:55</StartTime>
     <PrimaryGenre>Dans</PrimaryGenre>
     <Title>Cph Open</Title>
     <EpisodeTitle>DM-finaler i hip hop, battle og showdance</EpisodeTitle>
@@ -2667,7 +2511,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>20:40</StartTime>
+    <StartTime>20:30</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercopa de España</Title>
     <EpisodeTitle>FC Barcelona-Real Madrid</EpisodeTitle>
@@ -2680,7 +2524,7 @@
   </Event>
   <Event>
     <Date>30/12/2026</Date>
-    <StartTime>23:10</StartTime>
+    <StartTime>23:00</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Danish Fight Night</Title>
     <EpisodeTitle>Professionelt boksestævne</EpisodeTitle>
@@ -2693,7 +2537,7 @@
   </Event>
   <Event>
     <Date>31/12/2026</Date>
-    <StartTime>02:15</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -2719,7 +2563,7 @@
   </Event>
   <Event>
     <Date>31/12/2026</Date>
-    <StartTime>09:40</StartTime>
+    <StartTime>09:35</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>Futsal Ligaen</Title>
     <EpisodeTitle>Hjørring Futsal Klub-Albertslund IF</EpisodeTitle>
@@ -2732,7 +2576,7 @@
   </Event>
   <Event>
     <Date>31/12/2026</Date>
-    <StartTime>12:15</StartTime>
+    <StartTime>12:10</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>Futsal Ligaen</Title>
     <EpisodeTitle>Hjørring Futsal Klub-Albertslund IF</EpisodeTitle>
@@ -2745,7 +2589,7 @@
   </Event>
   <Event>
     <Date>31/12/2026</Date>
-    <StartTime>15:10</StartTime>
+    <StartTime>15:05</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>CUPRA FIP Tour</Title>
     <EpisodeTitle>FIP Bronze Copenhagen, finaler</EpisodeTitle>
@@ -2758,7 +2602,7 @@
   </Event>
   <Event>
     <Date>31/12/2026</Date>
-    <StartTime>20:30</StartTime>
+    <StartTime>20:20</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finaler i enerkajak</EpisodeTitle>
@@ -2771,7 +2615,7 @@
   </Event>
   <Event>
     <Date>31/12/2026</Date>
-    <StartTime>22:25</StartTime>
+    <StartTime>22:15</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Gala de Boxe record D'EOTTM</Title>
     <EpisodeTitle>Oliver Zaren-Osleys Iglesias</EpisodeTitle>
@@ -2784,7 +2628,7 @@
   </Event>
   <Event>
     <Date>31/12/2026</Date>
-    <StartTime>23:15</StartTime>
+    <StartTime>23:05</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -2796,8 +2640,8 @@
     <LongDescription>Ubesejrede Dina Thorslund møder australske Cherneka Johnson i kampen om hele fire VM-bælter i bantamvægt ved stævnet MVPW 05 på Caribe Royale i Orlando, Florida. Kommentatorer: Jonas Kvist Jepsen og Oliver Møllenberg.</LongDescription>
   </Event>
   <Event>
-    <Date>01/01/2027</Date>
-    <StartTime>00:05</StartTime>
+    <Date>31/12/2026</Date>
+    <StartTime>23:55</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>U19-EM</Title>
     <EpisodeTitle>Spanien-Tyskland</EpisodeTitle>
@@ -2810,7 +2654,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>02:25</StartTime>
+    <StartTime>02:15</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -2836,7 +2680,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>08:10</StartTime>
+    <StartTime>08:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Andrey Rublev</EpisodeTitle>
@@ -2849,7 +2693,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>09:15</StartTime>
+    <StartTime>09:10</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -2862,7 +2706,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>09:55</StartTime>
+    <StartTime>09:50</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -2875,7 +2719,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>12:05</StartTime>
+    <StartTime>12:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -2888,7 +2732,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>14:35</StartTime>
+    <StartTime>14:25</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -2901,7 +2745,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>16:40</StartTime>
+    <StartTime>16:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -2914,7 +2758,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>17:25</StartTime>
+    <StartTime>17:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -2927,7 +2771,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>18:25</StartTime>
+    <StartTime>18:15</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -2940,7 +2784,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>20:50</StartTime>
+    <StartTime>20:40</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -2953,7 +2797,7 @@
   </Event>
   <Event>
     <Date>01/01/2027</Date>
-    <StartTime>21:50</StartTime>
+    <StartTime>21:40</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Bakken Bears</EpisodeTitle>
@@ -2966,7 +2810,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>00:15</StartTime>
+    <StartTime>00:00</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -2979,7 +2823,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -3005,7 +2849,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>08:15</StartTime>
+    <StartTime>08:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -3044,7 +2888,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>10:50</StartTime>
+    <StartTime>10:45</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -3057,7 +2901,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>12:25</StartTime>
+    <StartTime>12:20</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Bakken Bears</EpisodeTitle>
@@ -3070,7 +2914,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>14:45</StartTime>
+    <StartTime>14:40</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -3083,7 +2927,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>15:25</StartTime>
+    <StartTime>15:20</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -3096,7 +2940,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>17:30</StartTime>
+    <StartTime>17:25</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -3109,7 +2953,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>18:10</StartTime>
+    <StartTime>18:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -3122,7 +2966,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>18:40</StartTime>
+    <StartTime>18:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -3135,7 +2979,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>19:20</StartTime>
+    <StartTime>19:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -3148,7 +2992,7 @@
   </Event>
   <Event>
     <Date>02/01/2027</Date>
-    <StartTime>21:45</StartTime>
+    <StartTime>21:35</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Herlev Fight Night</Title>
     <EpisodeTitle>Dansk eliteboksestævne</EpisodeTitle>
@@ -3161,7 +3005,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>02:15</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -3174,7 +3018,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -3187,7 +3031,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>07:40</StartTime>
+    <StartTime>07:50</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -3200,7 +3044,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>09:45</StartTime>
+    <StartTime>09:55</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -3213,7 +3057,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>12:10</StartTime>
+    <StartTime>12:15</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -3226,7 +3070,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>12:50</StartTime>
+    <StartTime>12:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -3239,7 +3083,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>13:40</StartTime>
+    <StartTime>13:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -3252,7 +3096,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>15:00</StartTime>
+    <StartTime>15:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -3265,7 +3109,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>16:05</StartTime>
+    <StartTime>16:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -3278,7 +3122,7 @@
   </Event>
   <Event>
     <Date>03/01/2027</Date>
-    <StartTime>18:35</StartTime>
+    <StartTime>18:40</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -3369,7 +3213,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>01:25</StartTime>
+    <StartTime>01:20</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -3382,7 +3226,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>02:05</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -3395,7 +3239,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:05</StartTime>
     <PrimaryGenre>Bordtennis</PrimaryGenre>
     <Title>WTT Finals Hong Kong</Title>
     <EpisodeTitle>Hugo Calderano-Shunsuke Togami</EpisodeTitle>
@@ -3421,7 +3265,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>10:25</StartTime>
+    <StartTime>10:30</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -3434,7 +3278,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>11:00</StartTime>
+    <StartTime>11:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -3564,7 +3408,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>20:20</StartTime>
+    <StartTime>20:15</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -3577,7 +3421,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>22:45</StartTime>
+    <StartTime>22:40</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -3590,7 +3434,7 @@
   </Event>
   <Event>
     <Date>04/01/2027</Date>
-    <StartTime>23:40</StartTime>
+    <StartTime>23:30</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Finaler fra Amsterdam</EpisodeTitle>
@@ -3603,7 +3447,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -3616,7 +3460,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -3629,7 +3473,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>08:05</StartTime>
+    <StartTime>08:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -3642,7 +3486,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>08:45</StartTime>
+    <StartTime>08:55</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Swedish Rental Kart Championship</Title>
     <EpisodeTitle>Sæsonfinale 2026</EpisodeTitle>
@@ -3655,7 +3499,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>09:10</StartTime>
+    <StartTime>09:20</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -3668,7 +3512,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>09:45</StartTime>
+    <StartTime>09:55</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -3681,7 +3525,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>10:25</StartTime>
+    <StartTime>10:30</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -3694,7 +3538,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>12:45</StartTime>
+    <StartTime>12:50</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -3720,7 +3564,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>15:45</StartTime>
+    <StartTime>15:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -3811,7 +3655,7 @@
   </Event>
   <Event>
     <Date>05/01/2027</Date>
-    <StartTime>21:35</StartTime>
+    <StartTime>21:30</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finale i enerkajak</EpisodeTitle>
@@ -3863,7 +3707,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>01:10</StartTime>
+    <StartTime>01:05</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Gala de Boxe record D'EOTTM</Title>
     <EpisodeTitle>Oliver Zaren-Osleys Iglesias</EpisodeTitle>
@@ -3902,7 +3746,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>11:45</StartTime>
+    <StartTime>11:40</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -3915,7 +3759,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>13:20</StartTime>
+    <StartTime>13:15</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Sverige (m)</EpisodeTitle>
@@ -3928,7 +3772,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>13:55</StartTime>
+    <StartTime>13:50</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
@@ -3941,7 +3785,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>14:30</StartTime>
+    <StartTime>14:25</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -3954,7 +3798,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>16:55</StartTime>
+    <StartTime>16:50</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -3967,7 +3811,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>18:00</StartTime>
+    <StartTime>17:50</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -3980,7 +3824,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>18:35</StartTime>
+    <StartTime>18:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -3993,7 +3837,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>19:15</StartTime>
+    <StartTime>19:10</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -4006,7 +3850,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>21:15</StartTime>
+    <StartTime>21:05</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -4019,7 +3863,7 @@
   </Event>
   <Event>
     <Date>06/01/2027</Date>
-    <StartTime>23:40</StartTime>
+    <StartTime>23:30</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
@@ -4032,7 +3876,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>01:55</StartTime>
+    <StartTime>01:40</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Semifinaler fra Amsterdam</EpisodeTitle>
@@ -4045,7 +3889,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>02:35</StartTime>
+    <StartTime>02:20</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -4058,7 +3902,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:05</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -4071,7 +3915,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>09:05</StartTime>
+    <StartTime>09:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -4097,7 +3941,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>12:00</StartTime>
+    <StartTime>12:05</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -4110,7 +3954,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>12:35</StartTime>
+    <StartTime>12:40</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -4149,7 +3993,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>17:50</StartTime>
+    <StartTime>17:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -4175,7 +4019,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>19:05</StartTime>
+    <StartTime>19:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -4188,7 +4032,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>19:40</StartTime>
+    <StartTime>19:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -4201,7 +4045,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>20:30</StartTime>
+    <StartTime>20:25</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -4214,7 +4058,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>21:50</StartTime>
+    <StartTime>21:45</StartTime>
     <PrimaryGenre>Bordtennis</PrimaryGenre>
     <Title>WTT Finals Hong Kong</Title>
     <EpisodeTitle>Hugo Calderano-Shunsuke Togami</EpisodeTitle>
@@ -4227,7 +4071,7 @@
   </Event>
   <Event>
     <Date>07/01/2027</Date>
-    <StartTime>23:00</StartTime>
+    <StartTime>22:55</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -4240,7 +4084,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>00:05</StartTime>
+    <StartTime>00:00</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Finaler fra Amsterdam</EpisodeTitle>
@@ -4253,7 +4097,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -4266,7 +4110,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>06:50</StartTime>
+    <StartTime>07:00</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>CUPRA FIP Tour</Title>
     <EpisodeTitle>FIP Bronze Copenhagen, finaler</EpisodeTitle>
@@ -4279,7 +4123,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>12:10</StartTime>
+    <StartTime>12:20</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -4292,7 +4136,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>12:45</StartTime>
+    <StartTime>12:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -4305,7 +4149,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>13:40</StartTime>
+    <StartTime>13:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -4318,7 +4162,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>15:00</StartTime>
+    <StartTime>15:05</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -4331,7 +4175,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>17:25</StartTime>
+    <StartTime>17:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -4370,7 +4214,7 @@
   </Event>
   <Event>
     <Date>08/01/2027</Date>
-    <StartTime>21:20</StartTime>
+    <StartTime>21:15</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -4396,7 +4240,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>02:25</StartTime>
+    <StartTime>02:20</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -4409,7 +4253,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -4422,7 +4266,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>09:25</StartTime>
+    <StartTime>09:35</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Årets sportspræstation på SPORT LIVE</Title>
     <EpisodeTitle>De største danske sportspræstationer i 2026</EpisodeTitle>
@@ -4435,7 +4279,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>10:30</StartTime>
+    <StartTime>10:35</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>Bologna-Palermo</EpisodeTitle>
@@ -4448,7 +4292,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>12:40</StartTime>
+    <StartTime>12:45</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -4500,7 +4344,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>17:15</StartTime>
+    <StartTime>17:20</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -4513,7 +4357,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>17:55</StartTime>
+    <StartTime>18:00</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -4578,7 +4422,7 @@
   </Event>
   <Event>
     <Date>09/01/2027</Date>
-    <StartTime>23:35</StartTime>
+    <StartTime>23:30</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajaksprint</Title>
     <EpisodeTitle>Finaler i enerkajak</EpisodeTitle>
@@ -4591,7 +4435,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>01:30</StartTime>
+    <StartTime>01:25</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -4604,7 +4448,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -4617,7 +4461,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-BC Prievidza</EpisodeTitle>
@@ -4630,7 +4474,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>09:15</StartTime>
+    <StartTime>09:20</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>FIBA Europe Cup</Title>
     <EpisodeTitle>Bakken Bears-Yukatel Denizli</EpisodeTitle>
@@ -4643,7 +4487,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>11:40</StartTime>
+    <StartTime>11:50</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -4656,7 +4500,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>12:40</StartTime>
+    <StartTime>12:50</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -4669,7 +4513,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>14:50</StartTime>
+    <StartTime>14:55</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -4682,7 +4526,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>15:25</StartTime>
+    <StartTime>15:30</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -4695,7 +4539,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>16:05</StartTime>
+    <StartTime>16:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -4708,7 +4552,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>16:55</StartTime>
+    <StartTime>17:00</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -4721,7 +4565,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>18:15</StartTime>
+    <StartTime>18:20</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -4747,7 +4591,7 @@
   </Event>
   <Event>
     <Date>10/01/2027</Date>
-    <StartTime>20:15</StartTime>
+    <StartTime>20:20</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -4799,7 +4643,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>01:25</StartTime>
+    <StartTime>01:20</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -4825,7 +4669,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -4838,7 +4682,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>09:10</StartTime>
+    <StartTime>09:15</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -4851,7 +4695,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>09:55</StartTime>
+    <StartTime>10:00</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -4864,7 +4708,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>10:35</StartTime>
+    <StartTime>10:40</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
@@ -4877,7 +4721,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>11:05</StartTime>
+    <StartTime>11:15</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -4890,7 +4734,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>13:30</StartTime>
+    <StartTime>13:35</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -4903,7 +4747,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>14:30</StartTime>
+    <StartTime>14:35</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -4916,7 +4760,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>15:10</StartTime>
+    <StartTime>15:15</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -4929,7 +4773,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>17:10</StartTime>
+    <StartTime>17:15</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -4968,7 +4812,7 @@
   </Event>
   <Event>
     <Date>11/01/2027</Date>
-    <StartTime>23:40</StartTime>
+    <StartTime>23:35</StartTime>
     <PrimaryGenre>Volleyball</PrimaryGenre>
     <Title>EM for herrer</Title>
     <EpisodeTitle>Frankrig-Polen</EpisodeTitle>
@@ -4981,7 +4825,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -5020,7 +4864,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>11:20</StartTime>
+    <StartTime>11:15</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Swedish Rental Kart Championship</Title>
     <EpisodeTitle>Sæsonfinale 2026</EpisodeTitle>
@@ -5033,7 +4877,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>11:45</StartTime>
+    <StartTime>11:40</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -5046,7 +4890,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>12:20</StartTime>
+    <StartTime>12:15</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -5098,7 +4942,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>14:45</StartTime>
+    <StartTime>14:40</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -5111,7 +4955,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>15:15</StartTime>
+    <StartTime>15:10</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -5124,7 +4968,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>15:55</StartTime>
+    <StartTime>15:50</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -5137,7 +4981,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>16:40</StartTime>
+    <StartTime>16:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -5150,7 +4994,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>17:40</StartTime>
+    <StartTime>17:35</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -5163,7 +5007,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>20:00</StartTime>
+    <StartTime>19:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -5176,7 +5020,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>20:50</StartTime>
+    <StartTime>20:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -5189,7 +5033,7 @@
   </Event>
   <Event>
     <Date>12/01/2027</Date>
-    <StartTime>22:10</StartTime>
+    <StartTime>22:05</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -5202,7 +5046,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>00:20</StartTime>
+    <StartTime>00:10</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -5215,7 +5059,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>00:55</StartTime>
+    <StartTime>00:45</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -5228,7 +5072,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>01:45</StartTime>
+    <StartTime>01:35</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Sverige (m)</EpisodeTitle>
@@ -5241,7 +5085,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>02:10</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -5254,7 +5098,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -5267,7 +5111,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>09:25</StartTime>
+    <StartTime>09:30</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -5280,7 +5124,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>10:25</StartTime>
+    <StartTime>10:30</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Norge (k)</EpisodeTitle>
@@ -5293,7 +5137,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>10:50</StartTime>
+    <StartTime>11:00</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Danmark-Norge (m)</EpisodeTitle>
@@ -5306,7 +5150,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>11:20</StartTime>
+    <StartTime>11:25</StartTime>
     <PrimaryGenre>Dans</PrimaryGenre>
     <Title>Cph Open</Title>
     <EpisodeTitle>DM-finaler i hip hop, battle og showdance</EpisodeTitle>
@@ -5319,7 +5163,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>11:55</StartTime>
+    <StartTime>12:00</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -5332,7 +5176,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>12:35</StartTime>
+    <StartTime>12:40</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -5345,7 +5189,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>13:30</StartTime>
+    <StartTime>13:35</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -5371,7 +5215,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>15:55</StartTime>
+    <StartTime>16:00</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -5384,7 +5228,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>17:30</StartTime>
+    <StartTime>17:35</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -5397,7 +5241,7 @@
   </Event>
   <Event>
     <Date>13/01/2027</Date>
-    <StartTime>18:00</StartTime>
+    <StartTime>18:05</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -5449,7 +5293,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>01:30</StartTime>
+    <StartTime>01:25</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -5462,7 +5306,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -5475,7 +5319,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Håndbold</PrimaryGenre>
     <Title>VM for klubhold</Title>
     <EpisodeTitle>FC Barcelona-Veszprém (m)</EpisodeTitle>
@@ -5488,7 +5332,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>08:40</StartTime>
+    <StartTime>08:50</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -5501,7 +5345,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>09:10</StartTime>
+    <StartTime>09:15</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -5514,7 +5358,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>09:50</StartTime>
+    <StartTime>10:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K2 Senior (m)</EpisodeTitle>
@@ -5527,7 +5371,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>10:30</StartTime>
+    <StartTime>10:40</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -5540,7 +5384,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>11:10</StartTime>
+    <StartTime>11:15</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -5553,7 +5397,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>13:15</StartTime>
+    <StartTime>13:20</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -5566,7 +5410,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>15:25</StartTime>
+    <StartTime>15:30</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -5579,7 +5423,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>16:05</StartTime>
+    <StartTime>16:10</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>Horsens IC-Gladsaxe BK</EpisodeTitle>
@@ -5618,7 +5462,7 @@
   </Event>
   <Event>
     <Date>14/01/2027</Date>
-    <StartTime>21:20</StartTime>
+    <StartTime>21:15</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Danish Fight Night</Title>
     <EpisodeTitle>Professionelt boksestævne</EpisodeTitle>
@@ -5631,7 +5475,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>00:25</StartTime>
+    <StartTime>00:20</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>2. afdeling, Aarhus</EpisodeTitle>
@@ -5644,7 +5488,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>01:00</StartTime>
+    <StartTime>00:50</StartTime>
     <PrimaryGenre>Gokart</PrimaryGenre>
     <Title>Dansk Gokart Cup</Title>
     <EpisodeTitle>6. afdeling, Taastrup</EpisodeTitle>
@@ -5657,7 +5501,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>01:35</StartTime>
+    <StartTime>01:30</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Norge-Danmark (m)</EpisodeTitle>
@@ -5670,7 +5514,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>02:10</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -5722,7 +5566,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>10:15</StartTime>
+    <StartTime>10:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Holger Rune-Alexander Blockx</EpisodeTitle>
@@ -5735,7 +5579,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>11:05</StartTime>
+    <StartTime>11:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Rumænien-Danmark</EpisodeTitle>
@@ -5748,7 +5592,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>13:05</StartTime>
+    <StartTime>13:00</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -5761,7 +5605,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>15:30</StartTime>
+    <StartTime>15:25</StartTime>
     <PrimaryGenre>3x3 basketball</PrimaryGenre>
     <Title>3x3 Nordic Cup</Title>
     <EpisodeTitle>Estland-Sverige (m)</EpisodeTitle>
@@ -5774,7 +5618,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>16:05</StartTime>
+    <StartTime>16:00</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -5787,7 +5631,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>17:10</StartTime>
+    <StartTime>17:00</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BK Vejen-BC Copenhagen</EpisodeTitle>
@@ -5800,7 +5644,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>19:30</StartTime>
+    <StartTime>19:20</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (k)</EpisodeTitle>
@@ -5813,7 +5657,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>20:00</StartTime>
+    <StartTime>19:50</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 U23 (m)</EpisodeTitle>
@@ -5826,7 +5670,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>20:40</StartTime>
+    <StartTime>20:25</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (k)</EpisodeTitle>
@@ -5839,7 +5683,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>21:10</StartTime>
+    <StartTime>20:55</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>VM i kajakmaraton</Title>
     <EpisodeTitle>K1 Senior (m)</EpisodeTitle>
@@ -5852,7 +5696,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>21:50</StartTime>
+    <StartTime>21:40</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Gala de Boxe record D'EOTTM</Title>
     <EpisodeTitle>Oliver Zaren-Osleys Iglesias</EpisodeTitle>
@@ -5865,7 +5709,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>22:40</StartTime>
+    <StartTime>22:25</StartTime>
     <PrimaryGenre>Boksning</PrimaryGenre>
     <Title>Cherneka Johnson-Dina Thorslund</Title>
     <EpisodeTitle>Firedobbelt VM-titelkamp fra USA</EpisodeTitle>
@@ -5878,7 +5722,7 @@
   </Event>
   <Event>
     <Date>15/01/2027</Date>
-    <StartTime>23:30</StartTime>
+    <StartTime>23:15</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -5891,7 +5735,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>01:40</StartTime>
+    <StartTime>01:25</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -5904,7 +5748,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>02:00</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
@@ -5917,7 +5761,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>07:00</StartTime>
+    <StartTime>07:10</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -5930,7 +5774,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>07:45</StartTime>
+    <StartTime>07:50</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -5943,7 +5787,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>08:25</StartTime>
+    <StartTime>08:35</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -5956,7 +5800,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>10:35</StartTime>
+    <StartTime>10:40</StartTime>
     <PrimaryGenre>Padel</PrimaryGenre>
     <Title>Fodboldspillernes DM</Title>
     <EpisodeTitle>Reportage fra Vejle Padelcenter</EpisodeTitle>
@@ -5969,7 +5813,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>11:10</StartTime>
+    <StartTime>11:20</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>SPORT LIVE vil til OL</Title>
     <EpisodeTitle>Programserie om unge danske OL-håb</EpisodeTitle>
@@ -5982,7 +5826,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>11:55</StartTime>
+    <StartTime>12:00</StartTime>
     <PrimaryGenre>Kajak</PrimaryGenre>
     <Title>DM i kajaksprint</Title>
     <EpisodeTitle>200-, 1000- og 2500-meterfinaler</EpisodeTitle>
@@ -5995,7 +5839,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>14:00</StartTime>
+    <StartTime>14:05</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Supercoppa Italiana</Title>
     <EpisodeTitle>Inter-Lazio</EpisodeTitle>
@@ -6008,7 +5852,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>16:05</StartTime>
+    <StartTime>16:10</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -6021,7 +5865,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>17:25</StartTime>
+    <StartTime>17:30</StartTime>
     <PrimaryGenre>Triatlon</PrimaryGenre>
     <Title>DATEV Challenge Roth</Title>
     <EpisodeTitle>1. etape, svømning</EpisodeTitle>
@@ -6034,7 +5878,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>18:25</StartTime>
+    <StartTime>18:30</StartTime>
     <PrimaryGenre>Roning</PrimaryGenre>
     <Title>VM i roning</Title>
     <EpisodeTitle>Finaler fra Amsterdam</EpisodeTitle>
@@ -6047,7 +5891,7 @@
   </Event>
   <Event>
     <Date>16/01/2027</Date>
-    <StartTime>20:30</StartTime>
+    <StartTime>20:35</StartTime>
     <PrimaryGenre>Basketball</PrimaryGenre>
     <Title>Basketligaen</Title>
     <EpisodeTitle>BK Vejen-BC Copenhagen</EpisodeTitle>
@@ -6164,7 +6008,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>13:50</StartTime>
+    <StartTime>13:45</StartTime>
     <PrimaryGenre>Futsal</PrimaryGenre>
     <Title>VM-kvalifikation</Title>
     <EpisodeTitle>Danmark-Portugal</EpisodeTitle>
@@ -6177,7 +6021,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>16:15</StartTime>
+    <StartTime>16:05</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>DM i disc golf</Title>
     <EpisodeTitle>Reportage fra Valbyparken</EpisodeTitle>
@@ -6190,7 +6034,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>16:55</StartTime>
+    <StartTime>16:45</StartTime>
     <PrimaryGenre>Sportsmagasin</PrimaryGenre>
     <Title>Overtime</Title>
     <EpisodeTitle>Magasinprogram om Basketligaen</EpisodeTitle>
@@ -6203,7 +6047,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>17:55</StartTime>
+    <StartTime>17:45</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Odense Open 2026</Title>
     <EpisodeTitle>Reportage fra Odense Squash Club</EpisodeTitle>
@@ -6216,7 +6060,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>18:35</StartTime>
+    <StartTime>18:25</StartTime>
     <PrimaryGenre>Squash</PrimaryGenre>
     <Title>Senior Grand Prix 3</Title>
     <EpisodeTitle>Reportage fra Skinderskovhallen i Herlev</EpisodeTitle>
@@ -6229,7 +6073,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>19:15</StartTime>
+    <StartTime>19:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Tallon Griekspoor-Alexander Blockx</EpisodeTitle>
@@ -6242,7 +6086,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>20:05</StartTime>
+    <StartTime>19:55</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Félix Auger-Aliassime-Ugo Humbert</EpisodeTitle>
@@ -6255,7 +6099,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>20:55</StartTime>
+    <StartTime>20:45</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Holger Rune</EpisodeTitle>
@@ -6268,7 +6112,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>22:15</StartTime>
+    <StartTime>22:05</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Andrey Rublev-Leo Borg</EpisodeTitle>
@@ -6281,7 +6125,7 @@
   </Event>
   <Event>
     <Date>17/01/2027</Date>
-    <StartTime>23:00</StartTime>
+    <StartTime>22:50</StartTime>
     <PrimaryGenre>Tennis</PrimaryGenre>
     <Title>UTS Gothenburg</Title>
     <EpisodeTitle>Brandon Nakashima-Ugo Humbert</EpisodeTitle>
@@ -6294,7 +6138,7 @@
   </Event>
   <Event>
     <Date>18/01/2027</Date>
-    <StartTime>00:10</StartTime>
+    <StartTime>00:00</StartTime>
     <PrimaryGenre>Fodbold</PrimaryGenre>
     <Title>Coppa Italia</Title>
     <EpisodeTitle>AC Milan-Monza</EpisodeTitle>
@@ -6307,7 +6151,7 @@
   </Event>
   <Event>
     <Date>18/01/2027</Date>
-    <StartTime>02:20</StartTime>
+    <StartTime>02:05</StartTime>
     <PrimaryGenre/>
     <Title>Godnat</Title>
     <EpisodeTitle>Slut på dagens programmer</EpisodeTitle>
